@@ -4,7 +4,7 @@ Do organizacji pracy używamy popularnego narzędzia ZenHub. Jest powiązane z r
 
 Zadania zarządzane są przez issues na githubie. 
 
-1. **Icebox ** - Zadania do zrobienia. 
+1. **Icebox** - Zadania do zrobienia. 
 
 2. Zadania na obecny sprint przenosimy do **Backloga*. Zadania te mają ustalone **story points** jest to abstrakcyjna jednostka estymacyjna. Ustalamy je za pomocą pokera planistycznego na początku sprintu.
 
