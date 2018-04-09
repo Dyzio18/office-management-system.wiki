@@ -6,7 +6,7 @@ Zadania zarządzane są przez issues na githubie.
 
 1. **Icebox** - Zadania do zrobienia. 
 
-2. Zadania na obecny sprint przenosimy do **Backloga*. Zadania te mają ustalone **story points** jest to abstrakcyjna jednostka estymacyjna. Ustalamy je za pomocą pokera planistycznego na początku sprintu.
+2. Zadania na obecny sprint przenosimy do **Backloga** . Zadania te mają ustalone **story points** jest to abstrakcyjna jednostka estymacyjna. Ustalamy je za pomocą pokera planistycznego na początku sprintu.
 
 3. **In progress** - jeżeli zaczynamy jakieś zadanie (Pamiętaj żeby przydzielić sie do niego! **Assign to ...**) 
 
