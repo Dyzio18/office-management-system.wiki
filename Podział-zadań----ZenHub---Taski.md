@@ -12,6 +12,6 @@ Zadania zarządzane są przez issues na githubie.
 
 4. **Review/QA** - Po skończonym zadaniu, przerzucamy je do tej sekcji i ozaczamy kogoś by sprawdził to co zrobiliśmy. Pamiętaj że etap rewizji zadania jest równie ważny. Kontrolujemy naszych współpracowników, testujemy daną funkcjonalność i przglądamy kod. Pamętaj żeby zawsze zrewizować kod kolegi i sprawdzić go z zasadami clean code. Wszyscy się uczymy dlatego dzięki temu etapowi możemy ciągle się udoskonalać.
 
-5. **Done **- Po skończonym i sprawdzonym zadaniu trafia ono tutaj. Ten etap oznacza że zadanie zostało sprawdzone i zaakceptowane przez zespół. Na koniec sprintu zakończone zadania zamykamy. 
+5. **Done**- Po skończonym i sprawdzonym zadaniu trafia ono tutaj. Ten etap oznacza że zadanie zostało sprawdzone i zaakceptowane przez zespół. Na koniec sprintu zakończone zadania zamykamy. 
 
 
