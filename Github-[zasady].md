@@ -70,3 +70,5 @@ Reviewer to osoba która zaakceptuje nasze zmiany i da "zielone światło". Jest
 
 Zostaniemy przekierowani na strone danego pull requestu. Teraz czekamy aż ktoś sprawdzi je i zaakceptuje. Od tego momentu Twoje zmiany zostaną połączone z główną częscią projektu.
 
+
+Wizualizacja naszych branchy: [https://github.com/Dyzio18/office-management-system/network](https://github.com/Dyzio18/office-management-system/network)
