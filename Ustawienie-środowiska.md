@@ -1,11 +1,15 @@
-##  Instaluje IDE (preferujemy IntelliJ IDEA)
-[https://www.jetbrains.com/idea/](https://www.jetbrains.com/idea/)
-
-## Pobieram Java SDK w wersji 1.8 (Java SE Development Kit 8u161) 
+##  Pobieram Java SDK w wersji 1.8 (Java SE Development Kit 8u161) 
 
 [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
-Dodatkowo w IDE musze podać scieżke do SDK
+##  Instaluje IDE (preferujemy IntelliJ IDEA)
+
+[https://www.jetbrains.com/idea/](https://www.jetbrains.com/idea/)
+
+##  Ustawienie SDK w IDE
+
+W oknie startowym IntelliJ klikamy "Create New Project", następnie w prawym górnym rogu wciskamy przycisk "New",
+wybieramy JDK i wskazujemy katalog w którym zainstalowaliśmy Java SDK.
 
 ## Pobieram repozytorium 
 
