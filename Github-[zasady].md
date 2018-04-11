@@ -38,4 +38,35 @@ Pamietaj zeby commit miał odpowiednią nazwe. Treść powinna odnosić sie do t
 Proponowałbym angielskie nazewnictwo choć tutaj przy takim projekcie nie jest to konieczne.
 Q: Dlaczego nazywać swoje commity i po co to komu?
 A: Żeby kod i repozytorium było uporządkowanie i czytelne.
-`git commit -am 'remove invalid default value' 
+Ta komenda dodaje wszystkie zmiany i dodaje message do commita `git commit -am 'remove invalid default value' 
+
+Ale lepiej dodawajcie commity w taki sposób:
+1. Sprawdzam zmiany `git status`
+2. Dodaje zmiany `git add <path1/plik1> <path2/plik1> <path2/plik2>`
+3. `git commit -m 'twoja nazwa commita'`
+
+Taka kolejność umożliwia nam dodanie tylko tych plików które chcemy. Chroni nas to przed dodaniem jakiś niepożądanych zmian i wystąpieniem konfliktów.
+[Rejestrowanie zmian w repozytorium](https://git-scm.com/book/pl/v1/Podstawy-Gita-Rejestrowanie-zmian-w-repozytorium)
+
+## Pull request
+
+Po dodaniu commitów i wrzuceniu tego brancha na serwer (repozytorium zdalne) przychodzi czas na połączenie naszych zmian ze zmianami innych osób. Możemy to robić na kilka sposobów poniżej przedstawie jeden z nich. Myślę że jest to najbezpieczniejsza metoda która pozwala na dosyć sprawną prace w grupie. 
+Gdy już mamy zmiany na naszym branchu lokalnie robimy `git push` . Gdy pierwszy raz wrzucamy naszego brancha 
+będziemy musieli wykonać jeszcze jedną komende (wyswietli sie w konsoli).
+Gdy już w zdalnym repozytorium mamy nasze zmiany na naszej gałęzi nadchodzi czas wrzucenia ich na **dev**. Robimy pull request. Przechodzimy na naszą gałąź i klikamy guzik: 
+
+![pull request 1](https://patryk-nizio.pl/files/img/github-poradnik/pull_request.PNG)
+
+Następnie wybieramy do jakiego brancha mamy dołączyć nasze zmiany. Nie wrzucamy ich na **master** bo to jest branch na którym chcemy hostować naszą stabilną wersje i robimy to dopiero gdy zakończymy jakiś większy etap. Jeżeli juz skończyliśmy daną funkcjonalność albo naszych zmian potrzebuje ktoś inny wrzucamy to na branch **dev**.  
+
+![pull request 1](https://patryk-nizio.pl/files/img/github-poradnik/pull_request-1.PNG)
+
+Wybieramy do jakiego brancha chcemy dołączyć nasze zmiany [1].
+Jeżeli wszystko jest okej [3] i nie ma konfliktów to kontynuujemy. Jeżeli są konflikty najpierw musimy je rozwiązać i wybrać odpowiednie fragmenty w kodzie. Następnie wpisujemy tytuł commita [4] i dłuższy komentarz [5] czego on dotyczył. 
+Dalej Przydzielamy osoby by zrobiły **review** i możemy oznaczyć odpowiednie pola. 
+Reviewer to osoba która zaakceptuje nasze zmiany i da "zielone światło". Jest to dobra praktyka żeby ktoś poza nami sprawdził nasz kod. Po tym wszystim tworzymy pull request [7]
+
+![pull request 2](https://patryk-nizio.pl/files/img/github-poradnik/pull_request-2.PNG) 
+
+Zostaniemy przekierowani na strone danego pull requestu. Teraz czekamy aż ktoś sprawdzi je i zaakceptuje. Od tego momentu Twoje zmiany zostaną połączone z główną częscią projektu.
+
