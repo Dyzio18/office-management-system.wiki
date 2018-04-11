@@ -11,6 +11,12 @@
 W oknie startowym IntelliJ klikamy "Create New Project", następnie w prawym górnym rogu wciskamy przycisk "New",
 wybieramy JDK i wskazujemy katalog w którym zainstalowaliśmy Java SDK.
 
+##  Połączenie GitHub w IntelliJ
+
+Wciskamy kombinacje klawiszy "Ctrl+Alt+S" , z panelu po lewej rozwijamy "Version Control", zaznaczamy "GitHub".
+w "Auth Type" zaznaczamy Password, wpisujemy swoje dane z konta GitHub i przyciskiem "Test" sprawdzamy czy 
+mamy połączenie.
+
 ## Pobieram repozytorium 
 
 `git clone https://github.com/Dyzio18/office-management-system.git`
