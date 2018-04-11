@@ -36,9 +36,10 @@ Dodatkowo każdy branch to osobna funkcjonalność. Pozwoli nam to na prace bez 
 
 Pamietaj zeby commit miał odpowiednią nazwe. Treść powinna odnosić sie do tego **co zrobiliśmy** a nie koniecznie jak. 
 Proponowałbym angielskie nazewnictwo choć tutaj przy takim projekcie nie jest to konieczne.
-Q: Dlaczego nazywać swoje commity i po co to komu?
-A: Żeby kod i repozytorium było uporządkowanie i czytelne.
-Ta komenda dodaje wszystkie zmiany i dodaje message do commita `git commit -am 'remove invalid default value' 
+* Q: Dlaczego nazywać swoje commity i po co to komu?
+* A: Żeby kod i repozytorium było uporządkowanie i czytelne.
+
+Ta komenda dodaje wszystkie zmiany i dodaje message do commita `git commit -am 'remove invalid default value' `
 
 Ale lepiej dodawajcie commity w taki sposób:
 1. Sprawdzam zmiany `git status`
