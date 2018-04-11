@@ -19,8 +19,7 @@ mamy połączenie.
 
 ## Pobieram repozytorium 
 
-`git clone https://github.com/Dyzio18/office-management-system.git`
+Na ekranie startowym IntelliJ wciskamy "Check out from Version Control", wybieramy "Git".
+W polu URL wybieramy "https://github.com/Dyzio18/office-management-system.git" a w polu
+"Directory" wskazujemy gdzie chcemy sklonować repozytorium.
 
-lub przez SSH
-
-`git clone git@github.com:Dyzio18/office-management-system.git`
