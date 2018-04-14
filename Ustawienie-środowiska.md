@@ -17,10 +17,18 @@ Wciskamy kombinacje klawiszy "Ctrl+Alt+S" , z panelu po lewej rozwijamy "Version
 w "Auth Type" zaznaczamy Password, wpisujemy swoje dane z konta GitHub i przyciskiem "Test" sprawdzamy czy 
 mamy połączenie.
 
-## Pobieram repozytorium 
+**Ale po co jak mamy terminal...** 
+
+### Pobieram repozytorium 
 
 Na ekranie startowym IntelliJ wciskamy "Check out from Version Control", wybieramy "Git".
 W polu URL wybieramy "https://github.com/Dyzio18/office-management-system.git" a w polu
 "Directory" wskazujemy gdzie chcemy sklonować repozytorium.
 Po szczegółowe informacje zachęcam do przeczytania tego rozdziału:
 https://www.jetbrains.com/help/idea/manage-projects-hosted-on-github.html
+
+
+## Baza danych (MySQL)
+
+Połączenie z BD:
+[https://dev.mysql.com/downloads/connector/j/](https://dev.mysql.com/downloads/connector/j/)
