@@ -24,4 +24,3 @@ W polu URL wybieramy "https://github.com/Dyzio18/office-management-system.git" a
 "Directory" wskazujemy gdzie chcemy sklonować repozytorium.
 Po szczegółowe informacje zachęcam do przeczytania tego rozdziału:
 https://www.jetbrains.com/help/idea/manage-projects-hosted-on-github.html
-
