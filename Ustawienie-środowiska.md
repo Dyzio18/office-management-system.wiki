@@ -32,3 +32,12 @@ https://www.jetbrains.com/help/idea/manage-projects-hosted-on-github.html
 
 Połączenie z BD:
 [https://dev.mysql.com/downloads/connector/j/](https://dev.mysql.com/downloads/connector/j/)
+
+## Lokalna baza danych
+
+Jeżeli ktoś potrzebuje dla własnych potrzeb lub też testów może skorzystać z oprogramowania MAMP. Link : 
+https://www.mamp.info/en/downloads/
+W czasie instalacji odznaczamy opcję dotyczącą MAMP PRO.
+Po uruchomieniu wciskamy przycisk "Open start page", następnie w górnym menu klikamy "Tools" i naciskamy
+przycisk "phpMyAdmin". Otwiera nam się okno w którym możemy po lewej stronie tworzyć nowe bazy danych. 
+ 
