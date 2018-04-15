@@ -33,6 +33,10 @@ https://www.jetbrains.com/help/idea/manage-projects-hosted-on-github.html
 Połączenie z BD:
 [https://dev.mysql.com/downloads/connector/j/](https://dev.mysql.com/downloads/connector/j/)
 
+Polecam pobrać sobie program MySQL Workbench do zarządzania bazą danych , którą potem można
+zaimportować do phpMyAdmin.
+https://dev.mysql.com/downloads/file/?id=474210
+
 ## Lokalna baza danych
 
 Jeżeli ktoś potrzebuje dla własnych potrzeb lub też testów może skorzystać z oprogramowania MAMP. Link : 
