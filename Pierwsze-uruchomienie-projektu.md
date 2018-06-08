@@ -15,6 +15,7 @@
 - `git branch -a`
 - `git checkout -b <branch_name>`
 - `git checkout <branch_name>`
+- `git pull origin dev`
 
 ### Wrzucanie commita
 - `cd office-management-system/`
