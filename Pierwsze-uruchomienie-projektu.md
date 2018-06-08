@@ -24,3 +24,5 @@
 - `git commit -m 'Nazwa Commita'`
 - `git push`
 - `git push --set-upstream origin <branch_name>`
+-------------------------------------------------
+- `git checkout -- <filename>`  - wycofanie lokalnych zmian
